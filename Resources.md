@@ -1,0 +1,11 @@
+We have found the following useful.
+
+## Tutorials
+* [Animate SVG with CSS](https://jonsuh.com/blog/animate-svg-with-css/)
+* [How To Create SVG Animation Using CSS](http://www.hongkiat.com/blog/advanced-svg-animation-css/)
+
+## Tools
+* [SVG Optimizer](https://petercollingridge.appspot.com/svg_optimiser)
+
+## Use Cases
+* [Can you Code this UI Concept?](https://stories.uplabs.com/can-you-code-this-ui-concept-vol-2-9c9763269640#.mcs636dcz)
