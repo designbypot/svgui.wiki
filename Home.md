@@ -1,3 +1,3 @@
-# Wecom to SVG UI Wiki!
+# Welcome to SVG UI Wiki!
 
 * [Resources](https://github.com/designbypot/svgui/wiki/Resources)
