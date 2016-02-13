@@ -6,6 +6,7 @@ We have found the following useful.
 
 ## Tools
 * [SVG Optimizer](https://petercollingridge.appspot.com/svg_optimiser)
+* [SVGO](https://github.com/svg/svgo)
 
 ## Use Cases
 * [Can you Code this UI Concept?](https://stories.uplabs.com/can-you-code-this-ui-concept-vol-2-9c9763269640#.mcs636dcz)
