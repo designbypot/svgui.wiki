@@ -3,7 +3,6 @@ We have found the following useful.
 ## Tutorials
 * [Animate SVG with CSS](https://jonsuh.com/blog/animate-svg-with-css/)
 * [How To Create SVG Animation Using CSS](http://www.hongkiat.com/blog/advanced-svg-animation-css/)
-* [React.js - Animations](https://facebook.github.io/react/docs/animation.html)
 
 ## Tools
 * [SVG Optimizer](https://petercollingridge.appspot.com/svg_optimiser)
