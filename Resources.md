@@ -5,6 +5,8 @@ We have found the following useful.
 * [How To Create SVG Animation Using CSS](http://www.hongkiat.com/blog/advanced-svg-animation-css/)
 * [Scale SVG](https://css-tricks.com/scale-svg/)
 * [Transforms on SVG elements](https://css-tricks.com/transforms-on-svg-elements/)
+* [SVG Transformation](http://tutorials.jenkov.com/svg/svg-transformation.html)
+* [SVG Animation on CSS Transform](https://css-tricks.com/svg-animation-on-css-transforms/)
 
 ## Tools
 * [SVG Optimizer](https://petercollingridge.appspot.com/svg_optimiser)
